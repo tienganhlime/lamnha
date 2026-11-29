@@ -1,7 +1,7 @@
 
 // V3.2: dien hai gia tri ben duoi mot lan truoc khi upload GitHub.
 // CANH BAO: GitHub Pages cong khai ca URL va ma truy cap neu dien vao day.
-var DEFAULT_BACKEND_URL = 'https://script.google.com/macros/s/AKfycbyU5-Wubf28PwlcR8sNKqAk3uCRh-6nJXfbkXA_U_SR4D84KVwy-gEiNLZAhesZ_qM/exec';
+var DEFAULT_BACKEND_URL = 'https://script.google.com/macros/s/AKfycbwSb3iLMRg_1ihoNP0gsWiGhzQXfPfH-Z3tQUg6vDyT13ndm1uquWXnslDdcNruSw/exec';
 var DEFAULT_ACCESS_KEY = 'da854416b27f43e19ecbbe36c2520bc784e4eb7f70134bcab6e4b16e9b397aec';
 var CONN_KEY='saleHunter.v3.connection';
 function readConnection(){
